@@ -216,7 +216,7 @@ return p.replace(/^Welke vorm is het voltooid deelwoord\?\s*\(([^)]+)\)$/i,"Wat 
 .replace(/^Welke vorm hoort bij (.+?)\?$/i,"Wat is de juiste werkwoordsvorm bij $1?")
 .replace(/^Welke vorm is juist (.+?)\?$/i,"Wat is de juiste werkwoordsvorm $1?")
 .replace(/^Welke vorm is (.+?)\?$/i,"Wat is de werkwoordsvorm van $1?")
-.replace(/^Welke vorm (.+?)\?$/i,"Wat is de juiste werkwoordsvorm: $1?");
+.replace(/^Welke vorm (.+?)\?$/i,"Wat is de juiste werkwoordsvorm: $1?").replace(/^Welke vorm hoort bij (.+)$/i,"Wat is de juiste werkwoordsvorm bij $1?").replace(/^Welke vorm is (.+)$/i,"Wat is de werkwoordsvorm van $1?").replace(/^Welke vorm (.+)$/i,"Wat is de juiste werkwoordsvorm: $1?");
 }
 for(const x of new Set([...BANK,...Object.values(GROUPS).flat(),...DETECTIVE,...Object.values(qualityTests).flat()]))x.prompt=rephraseQuestion(x.prompt);
 
