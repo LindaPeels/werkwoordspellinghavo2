@@ -147,7 +147,7 @@ else addGroup("niveau1",p,1,["Geef de ik-vorm van "+v+".","Welke vorm hoort bij 
 if(obj&&p==="10"&&!["crashen","babysitten"].includes(v))addGroup("niveau2",p,2,["Gisteren … de leerlingen "+obj+".","Vorige week … wij "+obj+".","Tijdens het weekend … zij "+obj+"."][i%3]+" ("+v+", vt)",mv,null,why);
 else addGroup("niveau2",p,2,["Geef de verleden tijd bij wij: "+v,"Schrijf de persoonsvorm in de verleden tijd, meervoud: "+v,"Zet ‘wij "+v+"’ in de verleden tijd. Noteer alleen de werkwoordsvorm."][i%3],mv,null,why);
 if(obj&&p==="10"&&!["crashen","babysitten"].includes(v))addGroup("niveau3",p,3,["De leerlingen hebben "+obj+" … .","Heb jij "+obj+" …?","Voor de vakantie hadden we "+obj+" … ."][i%3]+" ("+v+")",vd,null,why);
-else addGroup("niveau3",p,3,["Geef het voltooid deelwoord van "+v+".","Welke vorm is het voltooid deelwoord? ("+v+")","Noteer het vd van "+v+"."][i%3],vd,null,why);
+else addGroup("niveau3",p,3,["Wat is het voltooid deelwoord van "+v+"?","Wat is het voltooid deelwoord van "+v+"?","Wat is het voltooid deelwoord van "+v+"?"][i%3],vd,null,why);
 let wrong=hij===ik?ik+"t":ik; if(wrong===hij)wrong=hij+"t";
 addGroup("fouten",p,3,"Verbeter de fout: "+v+" — hij-vorm tt: "+wrong+".",hij,null,why);
 addGroup("toets",p,3,"Schrijf de juiste vorm: "+v+" — ik-vorm vt.",vt,null,why);
